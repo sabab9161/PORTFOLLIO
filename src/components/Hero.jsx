@@ -6,6 +6,7 @@ import SocialLinks from './SocialLinks'
 
 function Hero() {
   const typingText = useTypingText(['React Developer', 'MERN Stack Developer', 'Frontend Problem Solver'])
+  const resumeUrl = `${import.meta.env.BASE_URL}resume.pdf`
 
   return (
     <section id="home" className="relative overflow-hidden pt-28 sm:pt-32">
@@ -34,7 +35,7 @@ function Hero() {
             </a>
             <a
               className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition hover:-translate-y-0.5 hover:border-teal-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-teal-400"
-              href="/resume.pdf"
+              href={resumeUrl}
               target="_blank"
               rel="noopener noreferrer"
             >

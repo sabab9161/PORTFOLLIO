@@ -7,6 +7,7 @@ import SectionHeader from './SectionHeader'
 function Resume() {
   const [isPreviewOpen, setIsPreviewOpen] = useState(false)
   const primarySkills = skills.slice(0, 8).map((skill) => skill.name)
+  const resumeUrl = `${import.meta.env.BASE_URL}resume.pdf`
 
   return (
     <section id="resume" className="border-y border-slate-200 bg-white py-20 dark:border-slate-800 dark:bg-slate-900/50">
@@ -46,7 +47,7 @@ function Resume() {
               </button>
               <a
                 className="inline-flex items-center gap-2 rounded-full bg-teal-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-teal-600/20 transition hover:-translate-y-0.5 hover:bg-teal-700 hover:shadow-teal-600/30"
-                href="/resume.pdf"
+                href={resumeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -76,11 +77,11 @@ function Resume() {
             <div className="mt-5 space-y-5 text-sm leading-6">
               <section>
                 <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 dark:border-slate-800 dark:bg-slate-950">
-                  <iframe className="h-[60vh] w-full" src="/resume.pdf" title="Resume preview" />
+                  <iframe className="h-[60vh] w-full" src={resumeUrl} title="Resume preview" />
                 </div>
                 <a
                   className="mt-4 inline-flex items-center gap-2 rounded-full bg-teal-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-teal-700"
-                  href="/resume.pdf"
+                  href={resumeUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
