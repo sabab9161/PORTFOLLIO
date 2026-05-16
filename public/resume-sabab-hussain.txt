@@ -1,0 +1,28 @@
+Sabab Hussain
+React Developer | MERN Stack Developer
+Email: sabab.hussain@example.com
+GitHub: https://github.com/
+LinkedIn: https://www.linkedin.com/
+
+SUMMARY
+React and MERN Stack Developer focused on responsive UI, secure authentication, and practical full-stack project flows.
+
+TRAINING
+45 Days MERN Stack Developer Training from GrasTech
+
+SKILLS
+React, JavaScript, Tailwind CSS, Responsive UI, Node.js, Express.js, MongoDB, REST APIs, Authentication, Email OTP, Git/GitHub, UI Thinking
+
+PROJECTS
+Food-Express - MERN Food Delivery App
+- User authentication
+- OTP email verification
+- Food ordering system
+- Cart and checkout
+- Responsive UI
+- Admin dashboard
+
+MERN Meet - Video Call App
+- Video calling
+- Authentication
+- Real-time communication
